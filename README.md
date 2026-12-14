@@ -1,16 +1,21 @@
-### Hi there, Abdan here 👋
+# Abdan Madani
 
-<!--
-**abdanmadani/abdanmadani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Creative Technology · Software Engineering · Applied AI**
 
-Here are some ideas to get you started:
+I work at the intersection of product design, software engineering and applied AI, with a background in data science and business analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests include design engineering, developer tooling, AI-assisted development and reproducible research.
+
+## Current focus
+
+- Design-to-code workflows and reliable website delivery
+- Project continuity and reviewable changes in AI-assisted development
+- Reproducible data analysis and applied research
+
+## Open source
+
+I am exploring small, local-first developer tools and intend to develop them in public. My earlier repositories include academic learning materials forked from their original authors.
+
+## Elsewhere
+
+[Bersaama Studio](https://bersaamastudio.com)
